@@ -1,0 +1,17 @@
+{
+  "name": "vbench-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Cosine scoring benchmark CLI for small JSON vector sets with p50 and p95 latency output.",
+  "author": "Niels V.",
+  "license": "MIT",
+  "scripts": {
+    "check": "node --experimental-strip-types --check src/cli.ts && node --experimental-strip-types --check src/bench.ts && node --experimental-strip-types --check src/vectors.ts",
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "start": "node --experimental-strip-types src/cli.ts"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
